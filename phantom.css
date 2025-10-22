@@ -1,0 +1,204 @@
+*{
+    gap:30px;
+}
+div>img{
+    border-radius: 10px;
+    height: 320px;
+    width: 100%;
+}
+main{
+    display: grid;
+    grid-template-columns: 20% 20% 20%;
+    grid-template-rows: 320px 320px 320px 320px;
+}
+main > #art1{
+    background-image: url(images/phan1.jpg);
+
+}
+main > #art2{
+    background-image: url(images/phan2.jpg);
+}
+main > #art3{
+    background-image: url(images/phan3.jpg);
+}
+main > #art4{
+    background-image: url(images/phan4.jpg);
+}
+main > #art5{
+    background-image: url(images/phan5.jpg);
+}
+main > #art6{
+    background-image: url(images/phan6.jpg);
+}
+main > #art7{
+    background-image: url(images/phan7.jpg);
+}
+main > #art8{
+    background-image: url(images/phan8.jpg);
+}
+main > #art9{
+    background-image: url(images/phan9.jpg);
+}
+main > #art10{
+    background-image: url(images/phan10.jpg);
+}
+main > #art11{
+    background-image: url(images/phan11.jpg);
+}
+main > #art12{
+    background-image: url(images/phan12.jpg);
+}
+main >#art1 >div:hover{
+    background-color: transparent;
+}
+main > #art1 >div{
+    background-color: #857bb8b1 ;
+    height: 320px;
+    transition: 2s;
+}
+main >#art2 >div:hover{
+    background-color: transparent;
+}
+
+main > #art2 >div{
+    background-color: #e49189b7;
+    height: 320px;
+    transition: 2s;
+
+}
+main >#art3 >div:hover{
+    background-color: transparent;
+}
+main > #art3 >div{
+    background-color: #e0b59099;
+    height: 320px;
+    transition: 2s;
+}
+main >#art4 >div:hover{
+    background-color: transparent;
+}
+main > #art4 >div{
+    background-color: #e49189b7;
+    height: 320px;
+    transition: 2s;
+}
+main > #art5 >div{
+    background-color: #7e98cfa4;
+    height: 320px;
+    transition: 2s;
+}
+main >#art5 >div:hover{
+    background-color: transparent;
+}
+main > #art6 >div{
+    background-color: #79ad95a6;
+    height: 320px;
+    transition: 2s;
+}
+main >#art6 >div:hover{
+    background-color: transparent;
+}
+main >#art7 >div:hover{
+    background-color: transparent;
+}
+main > #art7 >div{
+    background-color: #857bb8b1 ;
+    height: 320px;
+    transition: 2s;
+}
+main >#art8 >div:hover{
+    background-color: transparent;
+}
+
+main > #art8 >div{
+    background-color: #e49189b7;
+    height: 320px;
+    transition: 2s;
+
+}
+main >#art9 >div:hover{
+    background-color: transparent;
+}
+main > #art9 >div{
+    background-color: #e0b59099;
+    height: 320px;
+    transition: 2s;
+    /* transform: scale(1.2); */
+}
+main >#art10 >div:hover{
+    background-color: transparent;
+}
+main > #art10 >div{
+    background-color: #7e98cfa4;
+    height: 320px;
+    transition: 2s;
+}
+main >#art11 >div:hover{
+    background-color: transparent;
+}
+main > #art11 >div{
+    background-color: #79ad95a6;
+    height: 320px;
+    transition: 2s;
+}
+main >#art12 >div:hover{
+    background-color: transparent;
+}
+main > #art12 >div{
+    background-color: #79ad95a6;
+    height: 320px;
+    transition: 2s;
+}
+main>article>div{
+    display: flex;
+    align-items: center;
+}
+main>article>div>div>h3{
+    font-size: 25px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+main>article>div>div>hr{
+    height:3px;
+    background-color: white;
+    margin-bottom: 15px;
+}
+main>article>div>div>p{
+    text-transform: uppercase;
+}
+main>#art1:hover{
+    transform: scale(1.1);
+}
+main>#art2:hover{
+    transform: scale(1.1);
+}
+main>#art3:hover{
+    transform: scale(1.1);
+}
+main>#art4:hover{
+    transform: scale(1.1);
+}
+main>#art5:hover{
+    transform: scale(1.1);
+}
+main>#art6:hover{
+    transform: scale(1.1);
+}
+main>#art7:hover{
+    transform: scale(1.1);
+}
+main>#art8:hover{
+    transform: scale(1.1);
+}
+main>#art9:hover{
+    transform: scale(1.1);
+}
+main>#art10:hover{
+    transform: scale(1.1);
+}
+main>#art11:hover{
+    transform: scale(1.1);
+}
+main>#art12:hover{
+    transform: scale(1.1);
+}
